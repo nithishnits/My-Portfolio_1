@@ -21,7 +21,7 @@ const AboutMe = () => {
         <ul className="flex flex-col gap-1">
           <li className="aboutRightLi">
             <span className="aboutRightLiSpan">Age:</span>
-            21
+            19
           </li>
           <li className="aboutRightLi">
             <span className="aboutRightLiSpan">Residence:</span>
@@ -33,7 +33,7 @@ const AboutMe = () => {
           </li>
           <li className="aboutRightLi">
             <span className="aboutRightLiSpan">Address:</span>
-            Navi Mumbai, Nerul
+            Mumbai,kurla
           </li>
         </ul>
       </div>

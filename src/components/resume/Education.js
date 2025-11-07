@@ -9,7 +9,7 @@ const Education = () => {
     <div className="w-full grid grid-cols-9 px-6">
       <div className="col-span-9 md:col-span-4">
         <ResumeTitle title="Experience" icon={<MdWork />} />
-        <ResumeCard
+        {/* <ResumeCard
           badge="2024 - Present"
           title="Junior Software Programmer"
           subTitle="Enpointe IO, Andheri West"
@@ -18,19 +18,19 @@ Designed and implemented APIs for exporting data to Excel and CSV formats, facil
 Resolved complex bugs and system errors, significantly improving application stability and performance.
 Created comprehensive API documentation to streamline the development process and enhance team collaboration.
  Vuejs, MySQL, Prisma, ExpressJs, NodeJs"
-        />
+        /> */}
         <ResumeCard
           badge="2024 - Present"
-          title="Web Developer"
-          subTitle="Arena GST, SIES GST"
-          des="Developed and maintained web applications, managed projects in a competitive programming environment, and contributed to creating a seamless user experience."
+          title="Sub head"
+          subTitle="Promotion dept of dotcomclub(jai hind)"
+          des="A Sub Head in the promotion team of Dotcom Club assists the Head in planning, organizing, and executing promotional activities, managing social media outreach, coordinating events, and ensuring effective communication to increase the club’s visibility and engagement within the college."
         />
-        <ResumeCard
+        {/* <ResumeCard
           badge="2023 - Present"
           title="Senior Technical Coordinator"
           subTitle="Computer Society of India (CSI), SIES GST"
           des="Led technical workshops, coordinated events, and managed technical resources for student development in various fields like web development and competitive programming."
-        />
+        /> */}
       </div>
       <div className="w-full h-full hidden lgl:flex justify-center items-center">
         <span className="w-[1px] h-full bg-zinc-800 inline-flex"></span>
@@ -38,9 +38,9 @@ Created comprehensive API documentation to streamline the development process an
       <div className="col-span-9 md:col-span-4">
         <ResumeTitle title="Education" icon={<GiGraduateCap />} />
         <ResumeCard
-          badge="2022 - Present"
-          title="Bachelor of Engineering, Computer Engineering"
-          subTitle="SIES Graduate School of Technology"
+          badge="2024 - Present"
+          title="Bachelor of vocational, software development"
+          subTitle="JAI HIND COLLEGE"
           des="Pursuing a bachelor's degree with a focus on web development, software engineering, and competitive programming."
         />
       </div>

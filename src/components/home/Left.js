@@ -41,14 +41,14 @@ const Left = () => {
           </p>
           <div className="flex justify-center gap-2 mt-2">
             <a
-              href="https://github.com/suthakaranburaj"
+              href="https://github.com/nithishnits"
               target="_blank"
               className="hover:text-designColor duration-300 cursor-pointer text-xl"
             >
               <FaGithub />
             </a>
             <a
-              href="https://www.linkedin.com/in/suthakar-anburaj-7bb816290/"
+              href="https://www.linkedin.com/in/nithish-nadar-9b1298309/"
               target="_blank"
               className="hover:text-designColor duration-300 cursor-pointer text-xl"
             >
@@ -69,7 +69,7 @@ const Left = () => {
               <SiCodechef />
             </a> */}
             <a
-              href="https://www.instagram.com/suthakaranburaj/"
+              href="https://www.instagram.com/whoissnits/"
               target="_blank"
               className="hover:text-designColor duration-300 cursor-pointer text-xl"
             >
@@ -82,13 +82,13 @@ const Left = () => {
             >
               <FaSquareXTwitter />
             </a>
-            <a
+            {/* <a
               href="https://leetcode.com/u/suthakaranburaj/"
               target="_blank"
               className="hover:text-designColor duration-300 cursor-pointer text-xl"
             >
               <SiLeetcode />
-            </a>
+            </a> */}
           </div>
         </div>
         <div className="flex h-14">
@@ -104,7 +104,7 @@ const Left = () => {
           </a>
           <button className="w-1/2 border-t-[1px] border-t-zinc-800 text-sm tracking-wide uppercase flex justify-center items-center gap-2 hover:text-designColor duration-300">
             <a
-              href="https://www.linkedin.com/in/suthakar-anburaj-7bb816290/"
+              href="https://www.linkedin.com/in/nithish-nadar-9b1298309/"
               target="_blank"
             >
               Contact me

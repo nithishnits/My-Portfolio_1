@@ -44,38 +44,38 @@ const Projects = () => {
               image={ECommerce}
             />
           </a>
-          <a href="https://github.com/suthakaranburaj/Promodoro-Timer-in-Python">
+          {/* <a href="https://github.com/suthakaranburaj/Promodoro-Timer-in-Python">
             <ProjectsCard
               title="Promodoro Timer"
               category="Desktop Application"
               image={timer}
             />
-          </a>
+          </a> */}
         </div>
         
         <div className="px-6">
-          <a href="https://github.com/suthakaranburaj/cars-website" target="_blank">
+          {/* <a href="https://github.com/suthakaranburaj/cars-website" target="_blank">
             <ProjectsCard
               title="Cars Renting Website"
               category="Full Stack Application"
               image={project2}
             />
-          </a>
+          </a> */}
           
-          <a href="https://github.com/suthakaranburaj/Password-Generator-in-Python" target="_blank">
+          {/* <a href="https://github.com/suthakaranburaj/Password-Generator-in-Python" target="_blank">
             <ProjectsCard
               title="Password Manager"
               category="Desktop Application"
               image={password_manager}
             />
-          </a>
-          <a href="https://github.com/suthakaranburaj/Netflix-clone-using-html-and-css" target="_blank">
+          </a> */}
+          {/* <a href="https://github.com/suthakaranburaj/Netflix-clone-using-html-and-css" target="_blank">
             <ProjectsCard
               title="Netflix Clone"
               category="Web application"
               image={netflix}
             />
-          </a>
+          </a> */}
           {/* <ProjectsCard
             title="Grapic Design"
             category="Design"
